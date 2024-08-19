@@ -10,6 +10,7 @@ Acronym Guide: A handy reference for the many acronyms you’ll encounter, from 
 
 Searchable Database: Easily find the information you need with our user-friendly search feature.
 
-Coming Soon: Educational Resources: Links to additional information and educational materials to deepen your understanding of Antarctic science and support. Important
+Future Offerings: 
+Educational Resources: Links to additional information and educational materials to deepen your understanding of Antarctic science and support.
 
-Dive in and discover the terms and acronyms that are essential to understanding and participating in the United States Antarctic Program!
+Dive in and discover the terms and acronyms that are essential to understanding and participating in the Antarctic realm!
