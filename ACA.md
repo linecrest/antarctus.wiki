@@ -17,4 +17,4 @@ The ACA also defines waste treatment and waste disposal procedures. Among other 
 USAP is covered by a master permit, to cover regular activities leading to field camp
 requirements and handling retrograde cargo. However, the ACA also requires special permits
 for other activities or projects, especially any activity outside established facilities or camps.
-http://www.nsf.gov/od/opp/antarct/aca/aca.jsp
+https://www.nsf.gov/od/opp/antarct/aca/aca.jsp
